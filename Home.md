@@ -4,3 +4,4 @@ We have created wiki-style pages for a quickly review. Individual links for vari
 
 * [Algorithms](https://github.com/raghurama123/PyLifeS/wiki/Algorithms)
 * [Glossary of terms](https://github.com/raghurama123/PyLifeS/wiki/Glossary-of-terms)
+* [Plots](https://github.com/raghurama123/PyLifeS/wiki/Plots)
